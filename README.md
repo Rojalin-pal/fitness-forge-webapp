@@ -1,4 +1,3 @@
-LIVE: https://forge-fitness-red.vercel.app/
 
 ## Run Locally
 
@@ -9,4 +8,5 @@ LIVE: https://forge-fitness-red.vercel.app/
    `npm install`
 2. Set env in [.env.local](.env.local) to your API key
 3. Run the app:
-   `npm run dev`
+   `npm run build`
+   `npm run start`
